@@ -26,7 +26,7 @@
 <h2><%= @dates_grenier.size %></h2>
 <span id="today" data-today=<%= DateTime.now.to_date %>></span>
 </main>
-<%= javascript_pack_tag "blockedDates" %>
+<%= javascript_include_tag "blockedDates" %>
 
 
 

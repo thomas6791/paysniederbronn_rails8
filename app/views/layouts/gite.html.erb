@@ -7,9 +7,9 @@
     <%= csp_meta_tag %>
     <%= display_meta_tags site: 'Gites' %>
 
-    <%= stylesheet_link_tag    'application', media: 'all', 'data-turbolinks-track': 'reload' %>
+    <%= stylesheet_link_tag "application" %>
     <link href="https://fonts.googleapis.com/css?family=Caveat|EB+Garamond|Kalam&display=swap" rel="stylesheet">
-    <%= javascript_include_tag 'application', 'data-turbolinks-track': 'reload' %>
+    <%= javascript_importmap_tags %>
   </head>
 
   <body id="gite">
@@ -18,5 +18,5 @@
     <%= yield %>
     <%= render "shared/footer" %>
   </body>
-  <%= javascript_pack_tag "navbar" %>
+  <%= javascript_include_tag "navbar" %>
 </html>

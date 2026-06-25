@@ -1,18 +1,27 @@
 // Rails 8 - DartSass entry point
-// Importing all partials manually (no require_tree with Propshaft)
 
-@use "articles";
-@use "blog_posts";
-@use "cart_items";
-@use "commerces";
-@use "frequent_asks";
-@use "holiday_rentings";
-@use "landing_pages";
-@use "ligne_maginots";
-@use "marche_noels";
-@use "orders";
-@use "pages";
-@use "products";
-@use "randonnees";
-@use "rentings";
-@use "subdomain_rentings";
+// Config (variables, colors, fonts)
+@import "config/colors";
+
+// Components (navbar, footer, cards, etc.)
+@import "components/index";
+
+// Pages subdirectory partials (home, articles, simulator, etc.)
+@import "pages/index";
+
+// Controller-specific stylesheets
+@import "articles";
+@import "blog_posts";
+@import "cart_items";
+@import "commerces";
+@import "frequent_asks";
+@import "holiday_rentings";
+@import "landing_pages";
+@import "ligne_maginots";
+@import "marche_noels";
+@import "orders";
+@import "pages";
+@import "products";
+@import "randonnees";
+@import "rentings";
+@import "subdomain_rentings";

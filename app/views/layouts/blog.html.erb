@@ -25,8 +25,8 @@
     <%= csp_meta_tag %>
     <%= display_meta_tags site: "" %>
 
-    <%= stylesheet_link_tag    'application', media: 'all', 'data-turbolinks-track': 'reload' %>
-    <%= javascript_include_tag 'application', 'data-turbolinks-track': 'reload' %>
+    <%= stylesheet_link_tag "application" %>
+    <%= javascript_importmap_tags %>
 
   </head>
 
@@ -48,7 +48,7 @@
     <%= render "shared/footer" %>
     <%= render 'shared/consent_banner', link: '/cookies' %>
   </body>
-  <%= javascript_pack_tag 'application', 'data-turbolinks-track': 'reload' %>
-  <%= javascript_pack_tag "navbar" %>
+  <%= javascript_importmap_tags %>
+  <%= javascript_include_tag "navbar" %>
 
 </html>

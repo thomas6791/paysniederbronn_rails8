@@ -454,3 +454,1242 @@ default_url_options is passed options: {}
 Completed 200 OK in 102ms (Views: 44.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 10.5ms)
 
 
+Started GET "/" for ::1 at 2026-06-25 17:45:59 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (45.6ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 19.8ms | GC: 9.1ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 1.6ms | GC: 0.2ms)
+  Rendered shared/_navbar.html.erb (Duration: 16.4ms | GC: 0.5ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.2ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 47.0ms | GC: 10.1ms)
+Completed 200 OK in 120ms (Views: 49.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 10.1ms)
+
+
+Started GET "/" for ::1 at 2026-06-25 17:46:12 +0200
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 1.1ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.9ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 4.2ms | GC: 0.2ms)
+Completed 200 OK in 94ms (Views: 4.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/" for ::1 at 2026-06-25 17:46:15 +0200
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 2.4ms | GC: 1.6ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 3.1ms | GC: 2.1ms)
+  Rendered shared/_mobile.html.erb (Duration: 1.1ms | GC: 1.1ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 12.8ms | GC: 8.8ms)
+Completed 200 OK in 91ms (Views: 13.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 15.2ms)
+
+
+Started GET "/" for ::1 at 2026-06-25 17:46:17 +0200
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.5ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.8ms | GC: 0.3ms)
+Completed 200 OK in 66ms (Views: 3.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/" for ::1 at 2026-06-25 17:46:17 +0200
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 1.2ms | GC: 0.6ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.7ms | GC: 0.8ms)
+Completed 200 OK in 68ms (Views: 3.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.8ms)
+
+
+Started GET "/" for ::1 at 2026-06-25 17:46:18 +0200
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.5ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.0ms | GC: 0.3ms)
+Completed 200 OK in 69ms (Views: 3.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.5ms)
+
+
+Started GET "/" for ::1 at 2026-06-25 17:46:18 +0200
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.5ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.8ms | GC: 0.2ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.6ms | GC: 0.2ms)
+Completed 200 OK in 65ms (Views: 2.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/favicon.ico" for ::1 at 2026-06-25 17:46:19 +0200
+  
+AbstractController::ActionNotFound (The action 'show' could not be found for LandingPagesController):
+  
+actionpack (8.0.5) lib/abstract_controller/base.rb:147:in `process'
+actionview (8.0.5) lib/action_view/rendering.rb:40:in `process'
+actionpack (8.0.5) lib/action_controller/metal.rb:252:in `dispatch'
+actionpack (8.0.5) lib/action_controller/metal.rb:335:in `dispatch'
+actionpack (8.0.5) lib/action_dispatch/routing/route_set.rb:67:in `dispatch'
+actionpack (8.0.5) lib/action_dispatch/routing/route_set.rb:50:in `serve'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:53:in `block in serve'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:133:in `block in find_routes'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:126:in `each'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:126:in `find_routes'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:34:in `serve'
+actionpack (8.0.5) lib/action_dispatch/routing/route_set.rb:908:in `call'
+railties (8.0.5) lib/rails/engine/lazy_route_set.rb:60:in `call'
+warden (1.2.9) lib/warden/manager.rb:36:in `block in call'
+warden (1.2.9) lib/warden/manager.rb:34:in `catch'
+warden (1.2.9) lib/warden/manager.rb:34:in `call'
+rack (3.2.6) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.6) lib/rack/etag.rb:29:in `call'
+rack (3.2.6) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.6) lib/rack/head.rb:15:in `call'
+actionpack (8.0.5) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.5) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.2) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.2) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.5) lib/active_record/migration.rb:670:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.5) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.5) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.3.0) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.3.0) lib/web_console/middleware.rb:28:in `block in call'
+web-console (4.3.0) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.3.0) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.5) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.5) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.6) lib/rack/method_override.rb:28:in `call'
+rack (3.2.6) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/executor.rb:16:in `call'
+propshaft (1.3.2) lib/propshaft/server.rb:37:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.6) lib/rack/sendfile.rb:131:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.5) lib/rails/engine.rb:535:in `call'
+puma (8.0.2) lib/puma/configuration.rb:305:in `call'
+puma (8.0.2) lib/puma/response.rb:79:in `block in handle_request'
+puma (8.0.2) lib/puma/thread_pool.rb:434:in `with_force_shutdown'
+puma (8.0.2) lib/puma/response.rb:78:in `handle_request'
+puma (8.0.2) lib/puma/server.rb:508:in `process_client'
+puma (8.0.2) lib/puma/server.rb:263:in `block in run'
+puma (8.0.2) lib/puma/thread_pool.rb:246:in `block in spawn_thread'
+Started GET "/" for ::1 at 2026-06-25 17:46:20 +0200
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.5ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.4ms | GC: 0.0ms)
+Completed 200 OK in 65ms (Views: 2.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/favicon.ico" for ::1 at 2026-06-25 17:46:21 +0200
+  
+AbstractController::ActionNotFound (The action 'show' could not be found for LandingPagesController):
+  
+actionpack (8.0.5) lib/abstract_controller/base.rb:147:in `process'
+actionview (8.0.5) lib/action_view/rendering.rb:40:in `process'
+actionpack (8.0.5) lib/action_controller/metal.rb:252:in `dispatch'
+actionpack (8.0.5) lib/action_controller/metal.rb:335:in `dispatch'
+actionpack (8.0.5) lib/action_dispatch/routing/route_set.rb:67:in `dispatch'
+actionpack (8.0.5) lib/action_dispatch/routing/route_set.rb:50:in `serve'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:53:in `block in serve'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:133:in `block in find_routes'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:126:in `each'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:126:in `find_routes'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:34:in `serve'
+actionpack (8.0.5) lib/action_dispatch/routing/route_set.rb:908:in `call'
+railties (8.0.5) lib/rails/engine/lazy_route_set.rb:60:in `call'
+warden (1.2.9) lib/warden/manager.rb:36:in `block in call'
+warden (1.2.9) lib/warden/manager.rb:34:in `catch'
+warden (1.2.9) lib/warden/manager.rb:34:in `call'
+rack (3.2.6) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.6) lib/rack/etag.rb:29:in `call'
+rack (3.2.6) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.6) lib/rack/head.rb:15:in `call'
+actionpack (8.0.5) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.5) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.2) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.2) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.5) lib/active_record/migration.rb:670:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.5) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.5) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.3.0) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.3.0) lib/web_console/middleware.rb:28:in `block in call'
+web-console (4.3.0) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.3.0) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.5) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.5) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.6) lib/rack/method_override.rb:28:in `call'
+rack (3.2.6) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/executor.rb:16:in `call'
+propshaft (1.3.2) lib/propshaft/server.rb:37:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.6) lib/rack/sendfile.rb:131:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.5) lib/rails/engine.rb:535:in `call'
+puma (8.0.2) lib/puma/configuration.rb:305:in `call'
+puma (8.0.2) lib/puma/response.rb:79:in `block in handle_request'
+puma (8.0.2) lib/puma/thread_pool.rb:434:in `with_force_shutdown'
+puma (8.0.2) lib/puma/response.rb:78:in `handle_request'
+puma (8.0.2) lib/puma/server.rb:508:in `process_client'
+puma (8.0.2) lib/puma/server.rb:263:in `block in run'
+puma (8.0.2) lib/puma/thread_pool.rb:246:in `block in spawn_thread'
+Started GET "/" for ::1 at 2026-06-25 17:46:38 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (1.4ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 20.1ms | GC: 9.2ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 1.7ms | GC: 0.2ms)
+  Rendered shared/_navbar.html.erb (Duration: 15.2ms | GC: 0.4ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.2ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 46.9ms | GC: 10.3ms)
+Completed 200 OK in 120ms (Views: 49.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 10.3ms)
+
+
+Started GET "/fr/simulateur" for ::1 at 2026-06-25 17:46:42 +0200
+Processing by PagesController#simulator as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/simulator.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  Rendered pages/simulator.html.erb within layouts/application (Duration: 46.7ms | GC: 0.9ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.8ms | GC: 0.1ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 49.0ms | GC: 1.0ms)
+Completed 200 OK in 121ms (Views: 49.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.4ms)
+
+
+Started GET "/fr/users/sign_out" for ::1 at 2026-06-25 17:46:42 +0200
+Processing by Devise::SessionsController#destroy as HTML
+  Parameters: {"locale"=>"fr"}
+default_url_options is passed options: {}
+
+Redirected to http://localhost:3000/fr
+Filter chain halted as :verify_signed_out_user rendered or redirected
+Completed 303 See Other in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/fr" for ::1 at 2026-06-25 17:46:42 +0200
+Processing by PagesController#home as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.7ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.1ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.0ms | GC: 0.0ms)
+Completed 200 OK in 68ms (Views: 3.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/de" for ::1 at 2026-06-25 17:46:43 +0200
+Processing by PagesController#home as HTML
+  Parameters: {"locale"=>"de"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.7ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 1.3ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 4.3ms | GC: 0.4ms)
+Completed 200 OK in 72ms (Views: 4.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/fr/marches-noel" for ::1 at 2026-06-25 17:46:44 +0200
+Processing by MarcheNoelsController#index as HTML
+  Parameters: {"locale"=>"fr"}
+Started GET "/fr/simulateur" for ::1 at 2026-06-25 17:46:44 +0200
+Processing by PagesController#simulator as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering marche_noels/index.html.erb within layouts/application
+  [1m[36mMarcheNoel Load (1.8ms)[0m  [1m[34mSELECT "holiday_rentings".* FROM "holiday_rentings" WHERE "holiday_rentings"."category" = 'marche' ORDER BY "holiday_rentings"."titre" ASC /*action='index',application='PaysniederbronnRails8',controller='marche_noels'*/[0m
+  ↳ app/views/marche_noels/index.html.erb:15
+  Rendered marche_noels/index.html.erb within layouts/application (Duration: 3.6ms | GC: 0.2ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 1.2ms | GC: 0.3ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.8ms | GC: 0.5ms)
+Completed 200 OK in 147ms (Views: 6.0ms | ActiveRecord: 19.4ms (1 query, 0 cached) | GC: 1.2ms)
+
+
+  Rendering layout layouts/application.html.erb
+  Rendering pages/simulator.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  Rendered pages/simulator.html.erb within layouts/application (Duration: 2.8ms | GC: 0.3ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.3ms | GC: 0.4ms)
+Completed 200 OK in 84ms (Views: 5.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.1ms)
+
+
+Started GET "/application.css" for ::1 at 2026-06-25 17:48:23 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (1.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+  
+AbstractController::ActionNotFound (The action 'show' could not be found for LandingPagesController):
+  
+actionpack (8.0.5) lib/abstract_controller/base.rb:147:in `process'
+actionview (8.0.5) lib/action_view/rendering.rb:40:in `process'
+actionpack (8.0.5) lib/action_controller/metal.rb:252:in `dispatch'
+actionpack (8.0.5) lib/action_controller/metal.rb:335:in `dispatch'
+actionpack (8.0.5) lib/action_dispatch/routing/route_set.rb:67:in `dispatch'
+actionpack (8.0.5) lib/action_dispatch/routing/route_set.rb:50:in `serve'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:53:in `block in serve'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:133:in `block in find_routes'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:126:in `each'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:126:in `find_routes'
+actionpack (8.0.5) lib/action_dispatch/journey/router.rb:34:in `serve'
+actionpack (8.0.5) lib/action_dispatch/routing/route_set.rb:908:in `call'
+railties (8.0.5) lib/rails/engine/lazy_route_set.rb:60:in `call'
+warden (1.2.9) lib/warden/manager.rb:36:in `block in call'
+warden (1.2.9) lib/warden/manager.rb:34:in `catch'
+warden (1.2.9) lib/warden/manager.rb:34:in `call'
+rack (3.2.6) lib/rack/tempfile_reaper.rb:20:in `call'
+rack (3.2.6) lib/rack/etag.rb:29:in `call'
+rack (3.2.6) lib/rack/conditional_get.rb:31:in `call'
+rack (3.2.6) lib/rack/head.rb:15:in `call'
+actionpack (8.0.5) lib/action_dispatch/http/permissions_policy.rb:38:in `call'
+actionpack (8.0.5) lib/action_dispatch/http/content_security_policy.rb:38:in `call'
+rack-session (2.1.2) lib/rack/session/abstract/id.rb:274:in `context'
+rack-session (2.1.2) lib/rack/session/abstract/id.rb:268:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/cookies.rb:706:in `call'
+activerecord (8.0.5) lib/active_record/migration.rb:670:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.5) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.5) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.3.0) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.3.0) lib/web_console/middleware.rb:28:in `block in call'
+web-console (4.3.0) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.3.0) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.5) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.5) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.6) lib/rack/method_override.rb:28:in `call'
+rack (3.2.6) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/executor.rb:16:in `call'
+propshaft (1.3.2) lib/propshaft/server.rb:37:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.6) lib/rack/sendfile.rb:131:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.5) lib/rails/engine.rb:535:in `call'
+puma (8.0.2) lib/puma/configuration.rb:305:in `call'
+puma (8.0.2) lib/puma/response.rb:79:in `block in handle_request'
+puma (8.0.2) lib/puma/thread_pool.rb:434:in `with_force_shutdown'
+puma (8.0.2) lib/puma/response.rb:78:in `handle_request'
+puma (8.0.2) lib/puma/server.rb:508:in `process_client'
+puma (8.0.2) lib/puma/server.rb:263:in `block in run'
+puma (8.0.2) lib/puma/thread_pool.rb:246:in `block in spawn_thread'
+Started GET "/fr/" for ::1 at 2026-06-25 17:48:55 +0200
+Processing by PagesController#home as */*
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 10.6ms | GC: 1.1ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 1.5ms | GC: 0.1ms)
+  Rendered shared/_navbar.html.erb (Duration: 13.9ms | GC: 0.3ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.2ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 36.8ms | GC: 1.6ms)
+Completed 200 OK in 96ms (Views: 38.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 2.4ms)
+
+
+Started GET "/fr/" for ::1 at 2026-06-25 17:49:15 +0200
+Processing by PagesController#home as */*
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 1.1ms | GC: 0.5ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.1ms | GC: 0.5ms)
+Completed 200 OK in 59ms (Views: 3.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 3.8ms)
+
+
+Started GET "/" for ::1 at 2026-06-25 17:49:34 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (1.7ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 20.8ms | GC: 9.7ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 1.7ms | GC: 0.2ms)
+  Rendered shared/_navbar.html.erb (Duration: 14.6ms | GC: 0.4ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.4ms | GC: 0.2ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 49.4ms | GC: 10.8ms)
+Completed 200 OK in 122ms (Views: 51.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 10.8ms)
+
+
+Started GET "/fr/users/sign_out" for ::1 at 2026-06-25 17:49:37 +0200
+Processing by Devise::SessionsController#destroy as HTML
+  Parameters: {"locale"=>"fr"}
+default_url_options is passed options: {}
+
+Redirected to http://localhost:3000/fr
+Filter chain halted as :verify_signed_out_user rendered or redirected
+Completed 303 See Other in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/fr" for ::1 at 2026-06-25 17:49:37 +0200
+Processing by PagesController#home as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.7ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.8ms | GC: 0.1ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.1ms | GC: 0.1ms)
+Completed 200 OK in 72ms (Views: 3.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/fr/taxe-invoice" for ::1 at 2026-06-25 17:49:37 +0200
+Processing by PagesController#taxe_invoice as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/taxe_invoice.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  Rendered pages/taxe_invoice.html.erb within layouts/application (Duration: 27.4ms | GC: 0.7ms)
+  Rendered layout layouts/application.html.erb (Duration: 27.7ms | GC: 0.7ms)
+Completed 500 Internal Server Error in 99ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.0ms)
+
+
+  
+ActionView::Template::Error (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001bb98>)
+Caused by: NoMethodError (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001bb98>)
+
+Information for: ActionView::Template::Error (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001bb98>):
+    49:   <% else %>
+    50:   <% end %>
+    51: </main>
+    52: <%= javascript_pack_tag "taxes" %>
+  
+app/views/pages/taxe_invoice.html.erb:52
+
+Information for cause: NoMethodError (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001bb98>):
+  
+app/views/pages/taxe_invoice.html.erb:52
+Started GET "/fr/contact" for ::1 at 2026-06-25 17:49:37 +0200
+Processing by PagesController#contact as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/contact.html.erb within layouts/application
+  Rendered pages/contact.html.erb within layouts/application (Duration: 0.3ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 1.2ms | GC: 0.1ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.1ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.3ms | GC: 0.1ms)
+Completed 200 OK in 73ms (Views: 3.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/fr/alentours" for ::1 at 2026-06-25 17:49:38 +0200
+Processing by PagesController#alentours as HTML
+  Parameters: {"locale"=>"fr"}
+Completed 500 Internal Server Error in 65ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Errno::ENOENT (No such file or directory @ rb_sysopen - config/cards.yml):
+  
+app/controllers/pages_controller.rb:30:in `read'
+app/controllers/pages_controller.rb:30:in `alentours'
+Started GET "/fr/location-vacances" for ::1 at 2026-06-25 17:49:38 +0200
+Processing by RentingsController#index as HTML
+  Parameters: {"locale"=>"fr"}
+  [1m[36mRenting Load (19.4ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (rentings.latitude IS NOT NULL AND rentings.longitude IS NOT NULL) /*action='index',application='PaysniederbronnRails8',controller='rentings'*/[0m
+  ↳ app/controllers/rentings_controller.rb:11:in `map'
+  Rendering layout layouts/application.html.erb
+  Rendering rentings/index.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  Rendered rentings/_selects.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  [1m[36mRenting Load (0.3ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" /*action='index',application='PaysniederbronnRails8',controller='rentings'*/[0m
+  ↳ app/views/rentings/_rentings.html.erb:1
+  Rendered rentings/_rentings.html.erb (Duration: 1.1ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered rentings/index.html.erb within layouts/application (Duration: 3.8ms | GC: 0.1ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.9ms | GC: 0.1ms)
+Completed 500 Internal Server Error in 101ms (ActiveRecord: 27.5ms (2 queries, 0 cached) | GC: 0.4ms)
+
+
+  
+ActionView::Template::Error (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001c2c8>)
+Caused by: NoMethodError (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001c2c8>)
+
+Information for: ActionView::Template::Error (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001c2c8>):
+    26: 
+    27: <%= link_to 'Gîte Lindauer', sub_lindauer_url %>
+    28: <%= link_to 'Meublés Heidelbeere', sub_hunckler_url %>
+    29: <%= javascript_pack_tag "map" %>
+    30: </main>
+  
+app/views/rentings/index.html.erb:29
+
+Information for cause: NoMethodError (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001c2c8>):
+  
+app/views/rentings/index.html.erb:29
+Started GET "/" for ::1 at 2026-06-25 17:49:40 +0200
+Processing by PagesController#home as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.5ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.7ms | GC: 1.1ms)
+Completed 200 OK in 67ms (Views: 4.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.1ms)
+
+
+Started GET "/fr" for ::1 at 2026-06-25 17:49:41 +0200
+Processing by PagesController#home as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 1.0ms | GC: 0.4ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.6ms | GC: 0.4ms)
+  Rendered shared/_navbar.html.erb (Duration: 1.1ms | GC: 0.4ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.6ms | GC: 0.7ms)
+Completed 200 OK in 69ms (Views: 3.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.7ms)
+
+
+Started GET "/fr/alentours" for ::1 at 2026-06-25 17:49:43 +0200
+Processing by PagesController#alentours as HTML
+  Parameters: {"locale"=>"fr"}
+Completed 500 Internal Server Error in 69ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Errno::ENOENT (No such file or directory @ rb_sysopen - config/cards.yml):
+  
+app/controllers/pages_controller.rb:30:in `read'
+app/controllers/pages_controller.rb:30:in `alentours'
+Started GET "/fr" for ::1 at 2026-06-25 17:49:44 +0200
+Processing by PagesController#home as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.7ms | GC: 0.1ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 2.8ms | GC: 0.3ms)
+Completed 200 OK in 69ms (Views: 3.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/blog?locale=fr" for ::1 at 2026-06-25 17:49:45 +0200
+Processing by BlogPostsController#index as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/blog.html.erb
+  Rendering blog_posts/index.html.erb within layouts/blog
+  [1m[36mBlogPost Load (2.4ms)[0m  [1m[34mSELECT "blog_posts".* FROM "blog_posts" WHERE "blog_posts"."published" = TRUE ORDER BY "blog_posts"."custom_date" DESC /*action='index',application='PaysniederbronnRails8',controller='blog_posts'*/[0m
+  ↳ app/views/blog_posts/index.html.erb:9
+  Rendered blog_posts/index.html.erb within layouts/blog (Duration: 4.5ms | GC: 0.1ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered shared/_blog_categories.html.erb (Duration: 0.8ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered shared/_nav_blog.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered shared/_consent_banner.html.erb (Duration: 0.4ms | GC: 0.0ms)
+  Rendered layout layouts/blog.html.erb (Duration: 9.7ms | GC: 0.3ms)
+Completed 500 Internal Server Error in 98ms (ActiveRecord: 14.4ms (1 query, 0 cached) | GC: 0.5ms)
+
+
+  
+ActionView::Template::Error (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001cae8>)
+Caused by: NoMethodError (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001cae8>)
+
+Information for: ActionView::Template::Error (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001cae8>):
+    48:     <%= render "shared/footer" %>
+    49:     <%= render 'shared/consent_banner', link: '/cookies' %>
+    50:   </body>
+    51:   <%= javascript_pack_tag 'application', 'data-turbolinks-track': 'reload' %>
+    52:   <%= javascript_pack_tag "navbar" %>
+    53: 
+    54: </html>
+  
+app/views/layouts/blog.html.erb:51
+
+Information for cause: NoMethodError (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001cae8>):
+  
+app/views/layouts/blog.html.erb:51
+Started GET "/fr" for ::1 at 2026-06-25 17:49:47 +0200
+Processing by PagesController#home as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 0.8ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 1.0ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 4.3ms | GC: 0.3ms)
+Completed 200 OK in 73ms (Views: 4.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/fr" for ::1 at 2026-06-25 17:51:56 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (1.6ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+Processing by PagesController#home as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 20.6ms | GC: 9.8ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 1.7ms | GC: 0.2ms)
+  Rendered shared/_navbar.html.erb (Duration: 16.6ms | GC: 0.6ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.2ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 50.2ms | GC: 11.0ms)
+Completed 200 OK in 124ms (Views: 52.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 11.0ms)
+
+
+Started GET "/fr/location-vacances" for ::1 at 2026-06-25 17:52:02 +0200
+Processing by RentingsController#index as HTML
+  Parameters: {"locale"=>"fr"}
+  [1m[36mRenting Load (17.3ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (rentings.latitude IS NOT NULL AND rentings.longitude IS NOT NULL) /*action='index',application='PaysniederbronnRails8',controller='rentings'*/[0m
+  ↳ app/controllers/rentings_controller.rb:11:in `map'
+  Rendering layout layouts/application.html.erb
+  Rendering rentings/index.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  Rendered rentings/_selects.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  [1m[36mRenting Load (0.2ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" /*action='index',application='PaysniederbronnRails8',controller='rentings'*/[0m
+  ↳ app/views/rentings/_rentings.html.erb:1
+  Rendered rentings/_rentings.html.erb (Duration: 1.6ms | GC: 0.3ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered rentings/index.html.erb within layouts/application (Duration: 5.3ms | GC: 0.3ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.4ms | GC: 0.3ms)
+Completed 500 Internal Server Error in 116ms (ActiveRecord: 23.5ms (2 queries, 0 cached) | GC: 2.0ms)
+
+
+  
+ActionView::Template::Error (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001bb70>)
+Caused by: NoMethodError (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001bb70>)
+
+Information for: ActionView::Template::Error (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001bb70>):
+    26: 
+    27: <%= link_to 'Gîte Lindauer', sub_lindauer_url %>
+    28: <%= link_to 'Meublés Heidelbeere', sub_hunckler_url %>
+    29: <%= javascript_pack_tag "map" %>
+    30: </main>
+  
+app/views/rentings/index.html.erb:29
+
+Information for cause: NoMethodError (undefined method `javascript_pack_tag' for #<ActionView::Base:0x0000000001bb70>):
+  
+app/views/rentings/index.html.erb:29
+Started GET "/fr/location-vacances" for ::1 at 2026-06-25 17:53:30 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (1.5ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+Processing by RentingsController#index as HTML
+  Parameters: {"locale"=>"fr"}
+  [1m[36mRenting Load (14.7ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (rentings.latitude IS NOT NULL AND rentings.longitude IS NOT NULL) /*action='index',application='PaysniederbronnRails8',controller='rentings'*/[0m
+  ↳ app/controllers/rentings_controller.rb:11:in `map'
+  Rendering layout layouts/application.html.erb
+  Rendering rentings/index.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  Rendered rentings/_selects.html.erb (Duration: 0.9ms | GC: 0.0ms)
+  [1m[36mRenting Load (0.6ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" /*action='index',application='PaysniederbronnRails8',controller='rentings'*/[0m
+  ↳ app/views/rentings/_rentings.html.erb:1
+  Rendered rentings/_rentings.html.erb (Duration: 1.5ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered rentings/index.html.erb within layouts/application (Duration: 23.9ms | GC: 11.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 1.4ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 16.6ms | GC: 0.4ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.3ms | GC: 0.1ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 52.3ms | GC: 12.0ms)
+Completed 200 OK in 151ms (Views: 54.1ms | ActiveRecord: 22.9ms (2 queries, 0 cached) | GC: 12.0ms)
+
+
+Started GET "/fr/location-vacances/select?rent=animaux" for ::1 at 2026-06-25 17:53:34 +0200
+Processing by RentingsController#select as HTML
+  Parameters: {"rent"=>"animaux", "locale"=>"fr"}
+default_url_options is passed options: {}
+
+Redirected to http://localhost:3000/fr/location-vacances
+Completed 302 Found in 79ms (ActiveRecord: 7.7ms (0 queries, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/fr/location-vacances" for ::1 at 2026-06-25 17:53:34 +0200
+Processing by RentingsController#index as HTML
+  Parameters: {"locale"=>"fr"}
+  [1m[36mRenting Load (0.5ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (rentings.latitude IS NOT NULL AND rentings.longitude IS NOT NULL) /*action='index',application='PaysniederbronnRails8',controller='rentings'*/[0m
+  ↳ app/controllers/rentings_controller.rb:11:in `map'
+  Rendering layout layouts/application.html.erb
+  Rendering rentings/index.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  Rendered rentings/_selects.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  [1m[36mRenting Load (0.2ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" /*action='index',application='PaysniederbronnRails8',controller='rentings'*/[0m
+  ↳ app/views/rentings/_rentings.html.erb:1
+  Rendered rentings/_rentings.html.erb (Duration: 0.6ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered rentings/index.html.erb within layouts/application (Duration: 1.4ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.3ms | GC: 0.1ms)
+Completed 200 OK in 68ms (Views: 3.2ms | ActiveRecord: 0.7ms (2 queries, 0 cached) | GC: 0.3ms)
+
+
+Started GET "/fr/location-vacances/select?rent=familles" for ::1 at 2026-06-25 17:53:35 +0200
+Processing by RentingsController#select as HTML
+  Parameters: {"rent"=>"familles", "locale"=>"fr"}
+default_url_options is passed options: {}
+
+Redirected to http://localhost:3000/fr/location-vacances
+Completed 302 Found in 67ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 2.8ms)
+
+
+Started GET "/fr/location-vacances" for ::1 at 2026-06-25 17:53:35 +0200
+Processing by RentingsController#index as HTML
+  Parameters: {"locale"=>"fr"}
+  [1m[36mRenting Load (0.7ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (rentings.latitude IS NOT NULL AND rentings.longitude IS NOT NULL) /*action='index',application='PaysniederbronnRails8',controller='rentings'*/[0m
+  ↳ app/controllers/rentings_controller.rb:11:in `map'
+  Rendering layout layouts/application.html.erb
+  Rendering rentings/index.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  Rendered rentings/_selects.html.erb (Duration: 0.4ms | GC: 0.0ms)
+  [1m[36mRenting Load (0.4ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" /*action='index',application='PaysniederbronnRails8',controller='rentings'*/[0m
+  ↳ app/views/rentings/_rentings.html.erb:1
+  Rendered rentings/_rentings.html.erb (Duration: 0.9ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered rentings/index.html.erb within layouts/application (Duration: 2.2ms | GC: 0.3ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 1.3ms | GC: 0.6ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 4.9ms | GC: 0.9ms)
+Completed 200 OK in 75ms (Views: 4.8ms | ActiveRecord: 1.1ms (2 queries, 0 cached) | GC: 0.9ms)
+
+
+Started GET "/fr/cures-thermales/station-thermale-niederbronn/location-cure-niederbronn" for ::1 at 2026-06-25 17:53:36 +0200
+Processing by LandingPagesController#location_cure_niederbronn as HTML
+  Parameters: {"locale"=>"fr"}
+  [1m[36mRenting Load (0.5ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (niederbronn_dist <= morsbronn_dist) AND (rentings.latitude IS NOT NULL AND rentings.longitude IS NOT NULL) /*action='location_cure_niederbronn',application='PaysniederbronnRails8',controller='landing_pages'*/[0m
+  ↳ app/controllers/landing_pages_controller.rb:89:in `map'
+  Rendering layout layouts/application.html.erb
+  Rendering landing_pages/location_cure_niederbronn.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  [1m[36mRenting Load (0.4ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (niederbronn_dist <= morsbronn_dist) /*action='location_cure_niederbronn',application='PaysniederbronnRails8',controller='landing_pages'*/[0m
+  ↳ app/views/rentings/_loc_niederbronn.html.erb:1
+  Rendered rentings/_loc_niederbronn.html.erb (Duration: 1.2ms | GC: 0.0ms)
+  Rendered landing_pages/location_cure_niederbronn.html.erb within layouts/application (Duration: 5.7ms | GC: 0.1ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 9.1ms | GC: 0.2ms)
+Completed 200 OK in 83ms (Views: 9.4ms | ActiveRecord: 0.9ms (2 queries, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/fr/alentours" for ::1 at 2026-06-25 17:53:38 +0200
+Processing by PagesController#alentours as HTML
+  Parameters: {"locale"=>"fr"}
+Completed 500 Internal Server Error in 63ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+  
+Errno::ENOENT (No such file or directory @ rb_sysopen - config/cards.yml):
+  
+app/controllers/pages_controller.rb:30:in `read'
+app/controllers/pages_controller.rb:30:in `alentours'
+Started GET "/fr/cures-thermales/station-thermale-niederbronn/location-cure-niederbronn" for ::1 at 2026-06-25 17:53:42 +0200
+Processing by LandingPagesController#location_cure_niederbronn as HTML
+  Parameters: {"locale"=>"fr"}
+  [1m[36mRenting Load (0.5ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (niederbronn_dist <= morsbronn_dist) AND (rentings.latitude IS NOT NULL AND rentings.longitude IS NOT NULL) /*action='location_cure_niederbronn',application='PaysniederbronnRails8',controller='landing_pages'*/[0m
+  ↳ app/controllers/landing_pages_controller.rb:89:in `map'
+  Rendering layout layouts/application.html.erb
+  Rendering landing_pages/location_cure_niederbronn.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  [1m[36mRenting Load (0.1ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (niederbronn_dist <= morsbronn_dist) /*action='location_cure_niederbronn',application='PaysniederbronnRails8',controller='landing_pages'*/[0m
+  ↳ app/views/rentings/_loc_niederbronn.html.erb:1
+  Rendered rentings/_loc_niederbronn.html.erb (Duration: 0.5ms | GC: 0.0ms)
+  Rendered landing_pages/location_cure_niederbronn.html.erb within layouts/application (Duration: 1.3ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 3.4ms | GC: 0.1ms)
+Completed 200 OK in 69ms (Views: 3.4ms | ActiveRecord: 0.6ms (2 queries, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/fr/alentours" for ::1 at 2026-06-25 17:53:44 +0200
+Processing by PagesController#alentours as HTML
+  Parameters: {"locale"=>"fr"}
+Completed 500 Internal Server Error in 69ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.2ms)
+
+
+  
+Errno::ENOENT (No such file or directory @ rb_sysopen - config/cards.yml):
+  
+app/controllers/pages_controller.rb:30:in `read'
+app/controllers/pages_controller.rb:30:in `alentours'
+Started GET "/fr/cures-thermales/station-thermale-niederbronn/location-cure-niederbronn" for ::1 at 2026-06-25 17:53:52 +0200
+Processing by LandingPagesController#location_cure_niederbronn as HTML
+  Parameters: {"locale"=>"fr"}
+  [1m[36mRenting Load (0.7ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (niederbronn_dist <= morsbronn_dist) AND (rentings.latitude IS NOT NULL AND rentings.longitude IS NOT NULL) /*action='location_cure_niederbronn',application='PaysniederbronnRails8',controller='landing_pages'*/[0m
+  ↳ app/controllers/landing_pages_controller.rb:89:in `map'
+  Rendering layout layouts/application.html.erb
+  Rendering landing_pages/location_cure_niederbronn.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  [1m[36mRenting Load (0.3ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (niederbronn_dist <= morsbronn_dist) /*action='location_cure_niederbronn',application='PaysniederbronnRails8',controller='landing_pages'*/[0m
+  ↳ app/views/rentings/_loc_niederbronn.html.erb:1
+  Rendered rentings/_loc_niederbronn.html.erb (Duration: 0.8ms | GC: 0.0ms)
+  Rendered landing_pages/location_cure_niederbronn.html.erb within layouts/application (Duration: 2.0ms | GC: 0.1ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 4.5ms | GC: 0.1ms)
+Completed 200 OK in 73ms (Views: 4.6ms | ActiveRecord: 0.9ms (2 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/blog?locale=fr" for ::1 at 2026-06-25 17:53:55 +0200
+Processing by BlogPostsController#index as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/blog.html.erb
+  Rendering blog_posts/index.html.erb within layouts/blog
+  [1m[36mBlogPost Load (1.9ms)[0m  [1m[34mSELECT "blog_posts".* FROM "blog_posts" WHERE "blog_posts"."published" = TRUE ORDER BY "blog_posts"."custom_date" DESC /*action='index',application='PaysniederbronnRails8',controller='blog_posts'*/[0m
+  ↳ app/views/blog_posts/index.html.erb:9
+  Rendered blog_posts/index.html.erb within layouts/blog (Duration: 4.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered shared/_blog_categories.html.erb (Duration: 0.5ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered shared/_nav_blog.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered shared/_consent_banner.html.erb (Duration: 0.4ms | GC: 0.0ms)
+  Rendered layout layouts/blog.html.erb (Duration: 8.8ms | GC: 0.1ms)
+Completed 200 OK in 91ms (Views: 7.5ms | ActiveRecord: 7.0ms (1 query, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/blog?locale=fr" for ::1 at 2026-06-25 17:53:59 +0200
+Processing by BlogPostsController#index as HTML
+  Parameters: {"locale"=>"fr"}
+  Rendering layout layouts/blog.html.erb
+  Rendering blog_posts/index.html.erb within layouts/blog
+  [1m[36mBlogPost Load (0.4ms)[0m  [1m[34mSELECT "blog_posts".* FROM "blog_posts" WHERE "blog_posts"."published" = TRUE ORDER BY "blog_posts"."custom_date" DESC /*action='index',application='PaysniederbronnRails8',controller='blog_posts'*/[0m
+  ↳ app/views/blog_posts/index.html.erb:9
+  Rendered blog_posts/index.html.erb within layouts/blog (Duration: 1.6ms | GC: 0.1ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered shared/_blog_categories.html.erb (Duration: 0.4ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered shared/_nav_blog.html.erb (Duration: 1.0ms | GC: 0.3ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_footer.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered shared/_consent_banner.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/blog.html.erb (Duration: 4.8ms | GC: 0.4ms)
+Completed 200 OK in 68ms (Views: 4.6ms | ActiveRecord: 0.4ms (1 query, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/fr/cures-thermales/station-thermale-niederbronn/location-cure-niederbronn" for ::1 at 2026-06-25 17:54:01 +0200
+Processing by LandingPagesController#location_cure_niederbronn as HTML
+  Parameters: {"locale"=>"fr"}
+  [1m[36mRenting Load (0.7ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (niederbronn_dist <= morsbronn_dist) AND (rentings.latitude IS NOT NULL AND rentings.longitude IS NOT NULL) /*action='location_cure_niederbronn',application='PaysniederbronnRails8',controller='landing_pages'*/[0m
+  ↳ app/controllers/landing_pages_controller.rb:89:in `map'
+  Rendering layout layouts/application.html.erb
+  Rendering landing_pages/location_cure_niederbronn.html.erb within layouts/application
+default_url_options is passed options: {}
+
+  [1m[36mRenting Load (0.3ms)[0m  [1m[34mSELECT "rentings".* FROM "rentings" WHERE (niederbronn_dist <= morsbronn_dist) /*action='location_cure_niederbronn',application='PaysniederbronnRails8',controller='landing_pages'*/[0m
+  ↳ app/views/rentings/_loc_niederbronn.html.erb:1
+  Rendered rentings/_loc_niederbronn.html.erb (Duration: 0.9ms | GC: 0.0ms)
+  Rendered landing_pages/location_cure_niederbronn.html.erb within layouts/application (Duration: 1.8ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 0.8ms | GC: 0.0ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.0ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.0ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 4.8ms | GC: 4.4ms)
+  Rendered layout layouts/application.html.erb (Duration: 8.9ms | GC: 4.4ms)
+Completed 200 OK in 77ms (Views: 9.0ms | ActiveRecord: 0.9ms (2 queries, 0 cached) | GC: 4.4ms)
+
+
