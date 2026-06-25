@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="<%= locale.to_s %>">
+  <head>
+    <!-- Google Tag Manager trigger for Turbolinks -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+    <%= display_meta_tags site: "" %>
+
+    <% if @locale_url != '/' %>
+      <% if locale == :fr %>
+        <link rel="alternate" hreflang="fr" href="https://www.paysniederbronn.fr/fr<%=@locale_url %>" />
+        <link rel="alternate" hreflang="en" href="https://www.paysniederbronn.fr/en<%=@locale_url %>" />
+        <link rel="alternate" hreflang="de" href="https://www.paysniederbronn.fr/de<%=@locale_url %>" />
+
+        <link rel="alternate" hreflang="x-default" href="www.paysniederbronn.fr/fr<%=@locale_url %>"/>
+
+      <% elsif locale == :en %>
+        <link rel="alternate" hreflang="fr" href="https://www.paysniederbronn.fr/fr<%=@locale_url %>" />
+        <link rel="alternate" hreflang="en" href="https://www.paysniederbronn.fr/en<%=@locale_url %>" />
+        <link rel="alternate" hreflang="de" href="https://www.paysniederbronn.fr/de<%=@locale_url %>" />
+
+        <link rel="alternate" hreflang="x-default" href="www.paysniederbronn.fr/fr<%=@locale_url %>"/>
+
+      <% elsif locale == :de %>
+        <link rel="alternate" hreflang="fr" href="https://www.paysniederbronn.fr/fr<%=@locale_url %>" />
+        <link rel="alternate" hreflang="en" href="https://www.paysniederbronn.fr/en<%=@locale_url %>" />
+        <link rel="alternate" hreflang="de" href="https://www.paysniederbronn.fr/de<%=@locale_url %>" />
+
+        <link rel="alternate" hreflang="x-default" href="www.paysniederbronn.fr/fr<%=@locale_url %>"/>
+      <% end %>
+    <% end %>
+
+    <% if @locale_url == '/' || @locale_url == "" %>
+      <link rel="alternate" hreflang="fr" href="https://www.paysniederbronn.fr/fr/" />
+      <link rel="alternate" hreflang="de" href="https://www.paysniederbronn.fr/de/" />
+      <link rel="alternate" hreflang="en" href="https://www.paysniederbronn.fr/en/" />
+
+      <link rel="alternate" hreflang="x-default" href="www.paysniederbronn.fr/fr/"/>
+    <% end %>
+
+
+    <!-- Facebook Open Graph data -->
+    <meta property="og:title" content="<%= meta_title %>" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="<%= request.original_url %>" />
+    <meta property="og:image" content="<%= meta_image %>" />
+    <meta property="og:description" content="<%= meta_description %>" />
+    <meta property="og:site_name" content="<%= meta_title %>" />
+
+    <!-- Twitter Card data -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="<%= DEFAULT_META["twitter_account"] %>">
+    <meta name="twitter:title" content="<%= meta_title %>">
+    <meta name="twitter:description" content="<%= meta_description %>">
+    <meta name="twitter:creator" content="<%= DEFAULT_META["twitter_account"] %>">
+    <meta name="twitter:image:src" content="<%= meta_image %>">
+
+    <%= stylesheet_link_tag "application" %>
+    <%= javascript_importmap_tags %>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.10/css/all.css">
+
+    <script type="text/javascript">
+       $(document).on('page:change', function(){
+       var url = window.location.href;
+
+       dataLayer.push({
+       'event':'pageView',
+       'virtualUrl': url
+       });
+       });
+    </script>
+     <!-- End Google Tag Manager trigger for Turbolinks -->
+
+     <!-- Google Tag Manager -->
+    <noscript>
+      <iframe src="//www.googletagmanager.com/ns.html?id=[YOUR ID]"
+        height="0" width="0" style="display:none;visibility:hidden">
+      </iframe>
+    </noscript>
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+     '//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-TQZ85P4');
+    </script>
+ <!-- End Google Tag Manager -->
+    <!-- Clarity tracking code for https://paysniederbronn.fr/ -->
+    <script>
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "4ulpxcrych");
+    </script>
+
+  </head>
+
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TQZ85P4"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <!-- End Google Tag Manager (noscript) -->
+    <header>
+      <%= render "shared/navbar" %>
+      <%= render "shared/mobile" %>
+    </header>
+    <%= render 'shared/flashes' %>
+    <%= yield %>
+    <%= render "shared/footer" %>
+  </body>
+</html>

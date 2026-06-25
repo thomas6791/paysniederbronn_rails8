@@ -1,0 +1,456 @@
+  [1m[35mSQL (0.3ms)[0m  [1m[35mSET search_path TO public /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (436.9ms)[0m  [1m[35mCREATE DATABASE "paysniederbronn_rails8_development" ENCODING = 'unicode' /*application='PaysniederbronnRails8'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO public /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (99.5ms)[0m  [1m[35mCREATE DATABASE "paysniederbronn_rails8_test" ENCODING = 'unicode' /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (16.4ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" character varying NOT NULL PRIMARY KEY) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (4.0ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" character varying NOT NULL PRIMARY KEY, "value" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.5ms)[0m  [1m[34mSELECT pg_try_advisory_lock(7524798679578362595) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (1.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (1.5ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Create (0.9ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ('environment', 'development', '2026-06-25 15:38:31.775017', '2026-06-25 15:38:31.775020') RETURNING "key" /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateHolidayRentings (20190705132302)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (9.7ms)[0m  [1m[35mCREATE TABLE "holiday_rentings" ("id" bigserial primary key, "name" character varying, "description" text, "summary" character varying, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.7ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190705132302') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateCategories (20190713173446)
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (7.5ms)[0m  [1m[35mCREATE TABLE "categories" ("id" bigserial primary key, "name" character varying, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.3ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190713173446') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateArticles (20190713174401)
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (5.6ms)[0m  [1m[35mCREATE TABLE "articles" ("id" bigserial primary key, "title" character varying, "description" character varying, "titre" character varying, "content" text, "summary" character varying, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.3ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190713174401') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreatePostCategories (20190713174411)
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (7.8ms)[0m  [1m[35mCREATE TABLE "post_categories" ("id" bigserial primary key, "category_id" bigint, "article_id" bigint, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL, CONSTRAINT "fk_rails_419dd5143d"
+FOREIGN KEY ("category_id")
+  REFERENCES "categories" ("id")
+, CONSTRAINT "fk_rails_8807702280"
+FOREIGN KEY ("article_id")
+  REFERENCES "articles" ("id")
+) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.3ms)[0m  [1m[35mCREATE INDEX "index_post_categories_on_category_id" ON "post_categories" ("category_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.1ms)[0m  [1m[35mCREATE INDEX "index_post_categories_on_article_id" ON "post_categories" ("article_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190713174411') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateAuthorBlogs (20190716182102)
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (6.6ms)[0m  [1m[35mCREATE TABLE "author_blogs" ("id" bigserial primary key, "name" character varying, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.3ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190716182102') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateBlogPosts (20190716182250)
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (7.7ms)[0m  [1m[35mCREATE TABLE "blog_posts" ("id" bigserial primary key, "author_blog_id" bigint, "title" character varying DEFAULT '', "description" character varying DEFAULT '', "published" boolean DEFAULT TRUE, "titre" character varying DEFAULT '', "content" text DEFAULT '', "custom_date" timestamp, "photos" character varying, "slug" character varying, "summary" text, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL, CONSTRAINT "fk_rails_0bd2ca814a"
+FOREIGN KEY ("author_blog_id")
+  REFERENCES "author_blogs" ("id")
+) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.4ms)[0m  [1m[35mCREATE INDEX "index_blog_posts_on_author_blog_id" ON "blog_posts" ("author_blog_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.3ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190716182250') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateBlogCategories (20190716183032)
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (7.0ms)[0m  [1m[35mCREATE TABLE "blog_categories" ("id" bigserial primary key, "name" character varying, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190716183032') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateBlogPostCategories (20190716183352)
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (4.2ms)[0m  [1m[35mCREATE TABLE "blog_post_categories" ("id" bigserial primary key, "blog_post_id" bigint, "blog_category_id" bigint, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL, CONSTRAINT "fk_rails_05c035fd50"
+FOREIGN KEY ("blog_post_id")
+  REFERENCES "blog_posts" ("id")
+, CONSTRAINT "fk_rails_698b2c386a"
+FOREIGN KEY ("blog_category_id")
+  REFERENCES "blog_categories" ("id")
+) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.8ms)[0m  [1m[35mCREATE INDEX "index_blog_post_categories_on_blog_post_id" ON "blog_post_categories" ("blog_post_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.3ms)[0m  [1m[35mCREATE INDEX "index_blog_post_categories_on_blog_category_id" ON "blog_post_categories" ("blog_category_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.3ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190716183352') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to ChangeNameInAuthorBlog (20190717075011)
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.3ms)[0m  [1m[35mALTER TABLE "author_blogs" ADD "first_name" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "author_blogs" ADD "last_name" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "author_blogs" ADD "nick_name" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.8ms)[0m  [1m[35mALTER TABLE "author_blogs" DROP COLUMN "name" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190717075011') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to ChangeArticle (20190720090351)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[35mALTER TABLE "articles" ADD "slug" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "articles" ADD "photos" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190720090351') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddForeignKey (20190721094038)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.6ms)[0m  [1m[35mALTER TABLE "post_categories" DROP CONSTRAINT "fk_rails_8807702280" /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[35mALTER TABLE "post_categories" DROP CONSTRAINT "fk_rails_419dd5143d" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.3ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190721094038') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.8ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddForeignKeyToArticlesCategory (20190721095322)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.5ms)[0m  [1m[35mALTER TABLE "articles" ADD "category_id" bigint /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.9ms)[0m  [1m[35mCREATE INDEX "index_articles_on_category_id" ON "articles" ("category_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (3.1ms)[0m  [1m[35mALTER TABLE "articles" ADD CONSTRAINT "fk_rails_af09d53ead"
+FOREIGN KEY ("category_id")
+  REFERENCES "categories" ("id")
+ /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20190721095322') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddElementsToRentings (20191017185553)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "website" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "city" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "zip_code" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "address" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "latitude" float /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "longitude" float /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "published" boolean /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.1ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20191017185553') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateRestaurants (20191202195315)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (3.8ms)[0m  [1m[35mCREATE TABLE "restaurants" ("id" bigserial primary key, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20191202195315') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateMarcheNoels (20191202200802)
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (5.2ms)[0m  [1m[35mCREATE TABLE "marche_noels" ("id" bigserial primary key, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20191202200802') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddElementsToHolidayRentings (20191203193814)
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.3ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "title" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "slug" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "holiday_rentings" RENAME COLUMN "name" TO "titre" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.1ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20191203193814') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateActiveStorageTables (20191226163804)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (6.0ms)[0m  [1m[35mCREATE TABLE "active_storage_blobs" ("id" bigserial primary key, "key" character varying NOT NULL, "filename" character varying NOT NULL, "content_type" character varying, "metadata" text, "byte_size" bigint NOT NULL, "checksum" character varying NOT NULL, "created_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.1ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_active_storage_blobs_on_key" ON "active_storage_blobs" ("key") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (3.4ms)[0m  [1m[35mCREATE TABLE "active_storage_attachments" ("id" bigserial primary key, "name" character varying NOT NULL, "record_type" character varying NOT NULL, "record_id" bigint NOT NULL, "blob_id" bigint NOT NULL, "created_at" timestamp NOT NULL, CONSTRAINT "fk_rails_c3b3935057"
+FOREIGN KEY ("blob_id")
+  REFERENCES "active_storage_blobs" ("id")
+) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.6ms)[0m  [1m[35mCREATE INDEX "index_active_storage_attachments_on_blob_id" ON "active_storage_attachments" ("blob_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.2ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_active_storage_attachments_uniqueness" ON "active_storage_attachments" ("record_type", "record_id", "name", "blob_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20191226163804') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateActionTextTables (20191226163805)
+  [1m[36mTRANSACTION (0.8ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (6.0ms)[0m  [1m[35mCREATE TABLE "action_text_rich_texts" ("id" bigserial primary key, "name" character varying NOT NULL, "body" text, "record_type" character varying NOT NULL, "record_id" bigint NOT NULL, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.1ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_action_text_rich_texts_uniqueness" ON "action_text_rich_texts" ("record_type", "record_id", "name") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20191226163805') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddCategoryToHolidayRentings (20200317202911)
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.4ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "category" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.1ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20200317202911') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddAirbnbToHolidayRenting (20200319190906)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.8ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "airbnb" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "booking" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20200319190906') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateRentings (20200323154815)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (2.8ms)[0m  [1m[35mCREATE TABLE "rentings" ("id" bigserial primary key, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20200323154815') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddLinksAndCanonicalToBlogPost (20200327120805)
+  [1m[36mTRANSACTION (0.8ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.5ms)[0m  [1m[35mALTER TABLE "blog_posts" ADD "canonical" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "blog_posts" ADD "link_left" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "blog_posts" ADD "link_right" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.3ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20200327120805') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddTelToRenting (20200522135032)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.7ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "tel" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "holiday_rentings" ADD "email" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.3ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20200522135032') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddElementsToRenting (20200528171729)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (3.2ms)[0m  [1m[35mALTER TABLE "rentings" ADD "titre" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "description" text /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "rentings" ADD "summary" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "rentings" ADD "website" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "address" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "zip_code" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "city" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "longitude" float /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "latitude" float /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "published" boolean /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "title" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "slug" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "rentings" ADD "category" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "airbnb" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "booking" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "rentings" ADD "tel" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "rentings" ADD "email" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20200528171729') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to DeviseCreateUsers (20200629190008)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (4.6ms)[0m  [1m[35mCREATE TABLE "users" ("id" bigserial primary key, "email" character varying DEFAULT '' NOT NULL, "encrypted_password" character varying DEFAULT '' NOT NULL, "reset_password_token" character varying, "reset_password_sent_at" timestamp, "remember_created_at" timestamp, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.6ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_users_on_email" ON "users" ("email") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.8ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_users_on_reset_password_token" ON "users" ("reset_password_token") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20200629190008') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddForeignKeyUserToRenting (20200630180755)
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.3ms)[0m  [1m[35mALTER TABLE "rentings" ADD "user_id" bigint /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.8ms)[0m  [1m[35mCREATE INDEX "index_rentings_on_user_id" ON "rentings" ("user_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.8ms)[0m  [1m[35mALTER TABLE "rentings" ADD CONSTRAINT "fk_rails_4202615c59"
+FOREIGN KEY ("user_id")
+  REFERENCES "users" ("id")
+ /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20200630180755') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddCapacityToRenting (20200704132018)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[35mALTER TABLE "rentings" ADD "capacity" integer /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "rentings" ADD "animals" boolean DEFAULT FALSE /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "rentings" ADD "family" boolean DEFAULT FALSE /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.4ms)[0m  [1m[35mALTER TABLE "rentings" ADD "cure" boolean DEFAULT FALSE /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "rentings" ADD "niederbronn_dist" float DEFAULT NULL /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.5ms)[0m  [1m[35mALTER TABLE "rentings" ADD "morsbronn_dist" float DEFAULT NULL /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20200704132018') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateRentingCategories (20201120214514)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (4.7ms)[0m  [1m[35mCREATE TABLE "renting_categories" ("id" bigserial primary key, "name" character varying, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20201120214514') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateRentingCats (20201120215306)
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (6.6ms)[0m  [1m[35mCREATE TABLE "renting_cats" ("id" bigserial primary key, "renting_id" bigint, "renting_category_id" bigint, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL, CONSTRAINT "fk_rails_4eea384e26"
+FOREIGN KEY ("renting_id")
+  REFERENCES "rentings" ("id")
+, CONSTRAINT "fk_rails_45eb1f2c1d"
+FOREIGN KEY ("renting_category_id")
+  REFERENCES "renting_categories" ("id")
+) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.0ms)[0m  [1m[35mCREATE INDEX "index_renting_cats_on_renting_id" ON "renting_cats" ("renting_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.3ms)[0m  [1m[35mCREATE INDEX "index_renting_cats_on_renting_category_id" ON "renting_cats" ("renting_category_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20201120215306') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateRandonnees (20201210163540)
+  [1m[36mTRANSACTION (15.9ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (20.1ms)[0m  [1m[35mCREATE TABLE "randonnees" ("id" bigserial primary key, "titre" character varying, "description" text, "slug" character varying, "title" character varying, "summary" character varying, "duree" character varying, "distance" float, "difficulty" character varying, "zip_code" character varying, "city" character varying, "metadescription" character varying, "longitude" float, "latitude" float, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20201210163540') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddPricesToHolidayRentings (20210107205823)
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.1ms)[0m  [1m[35mALTER TABLE "rentings" ADD "price_day_cents" integer DEFAULT 0 NOT NULL /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "rentings" ADD "price_week_cents" integer DEFAULT 0 NOT NULL /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210107205823') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddPricecureToHolidayRentings (20210128190715)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.4ms)[0m  [1m[35mALTER TABLE "rentings" ADD "price_cure_cents" integer DEFAULT 0 NOT NULL /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210128190715') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateFrequentAsks (20210215203550)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (3.8ms)[0m  [1m[35mCREATE TABLE "frequent_asks" ("id" bigserial primary key, "frequentasked_type" character varying, "frequentasked_id" bigint, "public" boolean DEFAULT TRUE NOT NULL, "question" character varying DEFAULT '' NOT NULL, "answer" text DEFAULT '' NOT NULL, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.8ms)[0m  [1m[35mCREATE INDEX "index_frequent_asks_on_frequentasked_type_and_frequentasked_id" ON "frequent_asks" ("frequentasked_type", "frequentasked_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210215203550') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateCommerces (20210317195501)
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (5.1ms)[0m  [1m[35mCREATE TABLE "commerces" ("id" bigserial primary key, "name" character varying, "description" text, "summary" character varying, "address" character varying, "city" character varying, "zip_code" character varying, "latitude" float, "longitude" float, "published" boolean, "title" character varying, "slug" character varying, "category" character varying, "tel" character varying, "email" character varying, "website" character varying, "user_id" bigint, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL, CONSTRAINT "fk_rails_d136760618"
+FOREIGN KEY ("user_id")
+  REFERENCES "users" ("id")
+) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.4ms)[0m  [1m[35mCREATE INDEX "index_commerces_on_user_id" ON "commerces" ("user_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210317195501') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateProducts (20210318201838)
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (5.3ms)[0m  [1m[35mCREATE TABLE "products" ("id" bigserial primary key, "name" character varying, "description" text, "commerce_id" bigint, "price_cents" integer, "quantity_max" integer, "availability" jsonb DEFAULT '{}' NOT NULL, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL, CONSTRAINT "fk_rails_5a3f77c4e1"
+FOREIGN KEY ("commerce_id")
+  REFERENCES "commerces" ("id")
+) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.0ms)[0m  [1m[35mCREATE INDEX "index_products_on_commerce_id" ON "products" ("commerce_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210318201838') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateCartItems (20210320200053)
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (4.7ms)[0m  [1m[35mCREATE TABLE "cart_items" ("id" bigserial primary key, "product_id" bigint, "quantity" integer, "subtotal_cents" integer DEFAULT 0 NOT NULL, "subtotal_currency" character varying DEFAULT 'USD' NOT NULL, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL, CONSTRAINT "fk_rails_681a180e84"
+FOREIGN KEY ("product_id")
+  REFERENCES "products" ("id")
+) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.8ms)[0m  [1m[35mCREATE INDEX "index_cart_items_on_product_id" ON "cart_items" ("product_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210320200053') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateOrders (20210323194548)
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (3.0ms)[0m  [1m[35mCREATE TABLE "orders" ("id" bigserial primary key, "state" character varying, "amount_cents" integer DEFAULT 0 NOT NULL, "amount_currency" character varying DEFAULT 'USD' NOT NULL, "checkout_session_id" character varying, "delivery_date" date, "created_at" timestamp NOT NULL, "updated_at" timestamp NOT NULL) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210323194548') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddElementsToOrders (20210326202718)
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.2ms)[0m  [1m[35mALTER TABLE "orders" ADD "email" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mALTER TABLE "orders" ADD "tel" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "orders" ADD "first_name" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "orders" ADD "last_name" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.4ms)[0m  [1m[35mALTER TABLE "orders" ADD "rgpd" boolean DEFAULT FALSE /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210326202718') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddReferencesToOrder (20210327183051)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[35mALTER TABLE "cart_items" ADD "order_id" bigint /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.3ms)[0m  [1m[35mCREATE INDEX "index_cart_items_on_order_id" ON "cart_items" ("order_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.3ms)[0m  [1m[35mALTER TABLE "cart_items" ADD CONSTRAINT "fk_rails_1bdb1366eb"
+FOREIGN KEY ("order_id")
+  REFERENCES "orders" ("id")
+ /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mALTER TABLE "orders" ADD "commerce_id" bigint /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.2ms)[0m  [1m[35mCREATE INDEX "index_orders_on_commerce_id" ON "orders" ("commerce_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.9ms)[0m  [1m[35mALTER TABLE "orders" ADD CONSTRAINT "fk_rails_05b35df71c"
+FOREIGN KEY ("commerce_id")
+  REFERENCES "commerces" ("id")
+ /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210327183051') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddCategoryToProduct (20210330182858)
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.1ms)[0m  [1m[35mALTER TABLE "products" ADD "category" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210330182858') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to ChangeCommerce (20210401104241)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[35mALTER TABLE "commerces" DROP COLUMN "slug" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.1ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210401104241') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddSlugToCommerces (20210401104528)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.8ms)[0m  [1m[35mALTER TABLE "commerces" ADD "slug" character varying /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.2ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_commerces_on_slug" ON "commerces" ("slug") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.3ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210401104528') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to CreateFriendlyIdSlugs (20210401104609)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (5.4ms)[0m  [1m[35mCREATE TABLE "friendly_id_slugs" ("id" bigserial primary key, "slug" character varying NOT NULL, "sluggable_id" integer NOT NULL, "sluggable_type" character varying(50), "scope" character varying, "created_at" timestamp(6)) /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[35mCREATE INDEX "index_friendly_id_slugs_on_sluggable_type_and_sluggable_id" ON "friendly_id_slugs" ("sluggable_type", "sluggable_id") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[35mCREATE INDEX "index_friendly_id_slugs_on_slug_and_sluggable_type" ON "friendly_id_slugs" ("slug", "sluggable_type") /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (1.1ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_friendly_id_slugs_on_slug_and_sluggable_type_and_scope" ON "friendly_id_slugs" ("slug", "sluggable_type", "scope") /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210401104609') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+Migrating to AddConsentToRenting (20210815183205)
+  [1m[36mTRANSACTION (0.9ms)[0m  [1m[35mBEGIN /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.4ms)[0m  [1m[35mALTER TABLE "rentings" ADD "consent_cgv" boolean DEFAULT FALSE /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.2ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20210815183205') RETURNING "version" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mCOMMIT /*application='PaysniederbronnRails8'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[34mSELECT pg_advisory_unlock(7524798679578362595) /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mArticle Count (16.3ms)[0m  [1m[34mSELECT COUNT(*) FROM "articles" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mArticle Count (25.7ms)[0m  [1m[34mSELECT COUNT(*) FROM "articles" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mRenting Count (1.1ms)[0m  [1m[34mSELECT COUNT(*) FROM "rentings" /*application='PaysniederbronnRails8'*/[0m
+  [1m[36mUser Count (1.2ms)[0m  [1m[34mSELECT COUNT(*) FROM "users" /*application='PaysniederbronnRails8'*/[0m
+Started GET "/" for ::1 at 2026-06-25 17:43:41 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (1.8ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+  
+ActiveRecord::PendingMigrationError (
+
+Migrations are pending. To resolve this issue, run:
+
+        bin/rails db:migrate
+
+You have 1 pending migration:
+
+db/migrate/20260625153841_add_devise_to_users.rb
+
+
+):
+  
+activerecord (8.0.5) lib/active_record/migration.rb:742:in `check_pending_migrations'
+activerecord (8.0.5) lib/active_record/migration.rb:659:in `block (2 levels) in call'
+activesupport (8.0.5) lib/active_support/file_update_checker.rb:85:in `execute'
+activerecord (8.0.5) lib/active_record/migration.rb:664:in `block in call'
+activerecord (8.0.5) lib/active_record/migration.rb:656:in `synchronize'
+activerecord (8.0.5) lib/active_record/migration.rb:656:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/callbacks.rb:31:in `block in call'
+activesupport (8.0.5) lib/active_support/callbacks.rb:100:in `run_callbacks'
+actionpack (8.0.5) lib/action_dispatch/middleware/callbacks.rb:30:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/executor.rb:16:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/actionable_exceptions.rb:18:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/debug_exceptions.rb:31:in `call'
+web-console (4.3.0) lib/web_console/middleware.rb:132:in `call_app'
+web-console (4.3.0) lib/web_console/middleware.rb:28:in `block in call'
+web-console (4.3.0) lib/web_console/middleware.rb:17:in `catch'
+web-console (4.3.0) lib/web_console/middleware.rb:17:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+railties (8.0.5) lib/rails/rack/logger.rb:41:in `call_app'
+railties (8.0.5) lib/rails/rack/logger.rb:29:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/request_id.rb:34:in `call'
+rack (3.2.6) lib/rack/method_override.rb:28:in `call'
+rack (3.2.6) lib/rack/runtime.rb:24:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:61:in `block in call'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:26:in `collect_events'
+actionpack (8.0.5) lib/action_dispatch/middleware/server_timing.rb:60:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/executor.rb:16:in `call'
+propshaft (1.3.2) lib/propshaft/server.rb:37:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/static.rb:27:in `call'
+rack (3.2.6) lib/rack/sendfile.rb:131:in `call'
+actionpack (8.0.5) lib/action_dispatch/middleware/host_authorization.rb:143:in `call'
+railties (8.0.5) lib/rails/engine.rb:535:in `call'
+puma (8.0.2) lib/puma/configuration.rb:305:in `call'
+puma (8.0.2) lib/puma/response.rb:79:in `block in handle_request'
+puma (8.0.2) lib/puma/thread_pool.rb:434:in `with_force_shutdown'
+puma (8.0.2) lib/puma/response.rb:78:in `handle_request'
+puma (8.0.2) lib/puma/server.rb:508:in `process_client'
+puma (8.0.2) lib/puma/server.rb:263:in `block in run'
+puma (8.0.2) lib/puma/thread_pool.rb:246:in `block in spawn_thread'
+Started GET "/" for ::1 at 2026-06-25 17:43:56 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (0.6ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+Processing by PagesController#home as */*
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 16.3ms | GC: 6.2ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 1.4ms | GC: 0.0ms)
+  Rendered shared/_navbar.html.erb (Duration: 45.2ms | GC: 2.6ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.2ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 72.5ms | GC: 9.1ms)
+Completed 200 OK in 130ms (Views: 73.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 9.1ms)
+
+
+Started GET "/" for ::1 at 2026-06-25 17:44:15 +0200
+  [1m[36mActiveRecord::SchemaMigration Load (0.8ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='PaysniederbronnRails8'*/[0m
+Processing by PagesController#home as */*
+  Rendering layout layouts/application.html.erb
+  Rendering pages/home.html.erb within layouts/application
+default_url_options is passed options: {}
+
+default_url_options is passed options: {}
+
+  Rendered pages/home.html.erb within layouts/application (Duration: 19.8ms | GC: 9.2ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_lang_nav.html.erb (Duration: 1.5ms | GC: 0.2ms)
+  Rendered shared/_navbar.html.erb (Duration: 12.6ms | GC: 0.5ms)
+  Rendered shared/_mobile.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered shared/_flashes.html.erb (Duration: 0.2ms | GC: 0.0ms)
+default_url_options is passed options: {}
+
+  Rendered shared/_footer.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 42.2ms | GC: 10.5ms)
+Completed 200 OK in 102ms (Views: 44.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 10.5ms)
+
+

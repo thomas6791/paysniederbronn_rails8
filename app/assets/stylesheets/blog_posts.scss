@@ -1,0 +1,195 @@
+#blog-layout {
+  display: grid;
+  width: 100%;
+  height: 100vh;
+  grid-template-areas:  "nav"
+                        "main"
+                        "footer";
+}
+.nav {
+  grid-area: nav;
+}
+.blog-css {
+  grid-area: main;
+  display: flex;
+  max-width: 1224px;
+  width: 100%;
+  margin: auto;
+  flex-direction: row-reverse;
+}
+footer {
+  grid-area: footer;
+}
+
+.blog {
+  min-height: 100vh;
+  display: flex;
+  width: 100%;
+  h1, h2, h3, h4, h5, h6 { font-weight: 400; }
+  h3, h4, h5, h6 { margin-top: 10px; }
+  article, aside {
+    width: 100%;
+  }
+  article {
+    padding: 0px 20px;
+  }
+  .article {
+    display: grid;
+    height: auto;
+    grid-auto-rows: min-content;
+    width: 100%;
+    grid-template-areas:  "titre"
+                          "breadcrumb"
+                          "entete"
+                          "text"
+                          "category"
+                          "author"
+                          "date"
+                          "links";
+    h1 { grid-area: titre; }
+    .entete { grid-area: entete; color: grey; font-style: italic; margin-bottom: 15px;
+      a { color: grey; text-decoration: none; }
+    }
+    .breadcrumb { grid-area: breadcrumb; }
+    .content { grid-area: text;
+      min-height: 80vh;
+      overflow: hidden;
+    }
+    .post-categories { grid-area: category; }
+    .author { grid-area: author; }
+    .date { grid-area: date; margin-bottom: 20px;}
+
+  }
+  .blog-title { font-family: 'Caveat', cursive; }
+  aside { width: auto; }
+  .content {}
+  .post-categories {
+    margin-bottom: 15px;
+    margin-top: 15px;
+    span {
+      border: solid 2px lightseagreen;
+      border-radius: 25px;
+      padding: 5px 10px;
+    }
+    hr { color: lightseagreen; }
+  }
+  .float-text {
+    border: solid 2px lightseagreen;
+    border-radius: 5px;
+    padding: 10px;
+    word-break: break-word;
+    font-size: 1.1em;
+    max-width: 30%;
+    font-weight: bold;
+    &.right {
+      float: right;
+      margin: 10px 0px 10px 10px;
+    }
+    &.left {
+      float: left;
+      margin: 10px 10px 10px 0px;
+    }
+  }
+  .float-text + h2 { clear: both; }
+}
+.articles-list {
+  padding: 0px 10px;
+  a {
+    color: black;
+    text-decoration: none;
+  }
+  li {
+    list-style-type: none;
+    margin: 0px;
+    border-top: solid 0.5px #ECEBEB;
+    height: 70px;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &:hover {
+      -webkit-transition: all 0.3s ease 0s;
+      -moz-transition: all 0.3s ease 0s;
+      -o-transition: all 0.3s ease 0s;
+      -ms-transition: all 0.3s ease 0s;
+      transition: all 0.3s ease 0s;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+      border: none;
+    }
+  }
+
+  &.none { padding: 0px;
+    li:hover {}
+  }
+
+}
+.linksblog {
+  display: flex;
+   grid-area: links;
+}
+.linkblog {
+  text-decoration: none;
+  color: black;
+  width: 100%;
+  list-style-type: none;
+  margin: 0px;
+  border-top: solid 0.5px #ECEBEB;
+  height: 70px;
+  padding: 5px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &:hover {
+    -webkit-transition: all 0.3s ease 0s;
+    -moz-transition: all 0.3s ease 0s;
+    -o-transition: all 0.3s ease 0s;
+    -ms-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    border: none;
+  }
+  a { text-decoration: none; }
+  &.left { border-left: solid 4px lightseagreen; }
+  &.right { border-right: solid 4px lightseagreen; }
+}
+// Smallest device
+@media (min-width: 100px) and (max-width: 575px) {
+  article {
+    .image-float {
+      float: none;
+      margin: 0px 0px 0px 0px !important;
+    }
+  }
+  .blog .float-text.right {
+    float: none;
+    width: 100%;
+    display: block;
+    min-width: 90%;
+  }
+  .blog .float-text.left {
+    float: none;
+    width: 100%;
+    display: block;
+    min-width: 90%;
+  }
+}
+
+// Small devices (landscape phones, 576px and up)
+@media (min-width: 576px) {
+}
+
+// Medium devices (tablets, 768px and up)
+@media (min-width: 768px) {
+
+}
+
+// Large devices (desktops, 992px and up)
+@media (min-width: 992px) {
+
+}
+
+// Extra large devices (large desktops, 1200px and up)
+@media (min-width: 1200px) {
+
+}
+

@@ -1,0 +1,103 @@
+<main>
+  <% if params[:action] == "edit" %>
+    <h1>Modifier votre location de vacances</h1>
+  <% else %>
+    <h1>Ajouter votre location de vacances</h1>
+  <% end %>
+  <section class="form-create" data-controller="form">
+    <%= simple_form_for @annonce do |f| %>
+      <div class="first">
+        <%= f.input :titre, label: "Titre de l'annonce" %>
+        <%= f.rich_text_area :description %>
+      </div>
+      <div class="second">
+        <%= f.input :tel, label: "N° de telephone" %>
+        <%= f.input :email, label: "Email" %>
+        <%= f.input :capacity, label: "Capacité d'accueil" %>
+      </div>
+      <div class="second">
+        <%= f.input :address, label: "Adresse de la location", input_html: { "data-form-target" => "content" } %>
+        <div class="city">
+          <%= f.input :city, label: "Ville", input_html: { "data-form-target" => "content" } %>
+          <%= f.input :zip_code, label: "Code Postal", input_html: { "data-form-target" => "content" } %>
+        </div>
+      </div>
+      <div class="third">
+        <%= f.input :avatar, as: :file, label:"Photo de profil de l'annonce" %>
+      </div>
+      <div class="third">
+        <%= f.input :photos, as: :file, input_html: { multiple: true } %>
+      </div>
+
+      <% if params[:action] == "edit" %>
+        <div class="third photos #photos">
+          <ul>
+            <% @annonce.photos.each do |photo| %>
+              <li>
+                <%= image_tag(photo) %>
+                <%= link_to remove_photo_rentings_path(annonce: @annonce.id, photo: photo.id) do %>
+                  <i class="far fa-trash-alt" title="Supprimer la photo"></i>
+                <% end %>
+              </li>
+            <% end %>
+          </ul>
+        </div>
+      <% end %>
+
+      <div class="third">
+        <%= f.input :website, label: 'Site internet' %>
+      </div>
+      <div class="third options">
+        <label for="">Catégorie d'hébergement</label>
+        <%= f.input :category, :collection => ["Gîte","Appartement","Studio", "Camping", "Hébergement insolite", "Chambre d'hôte", "Chambre chez l'habitant"], :prompt => "Choisir une catégorie d'hébergement", label: false %>
+        <br>
+        <label>Hébergement prévu pour :</label>
+        <%= f.association :renting_categories, as: :check_boxes %>
+      </div>
+
+      <div class="second city">
+        <%= f.input :price_day, label: "Prix/nuit" %>
+        <%= f.input :price_week, label: "Prix/semaine" %>
+        <%= f.input :price_cure, label: "Prix pour une cure de 3 semaines" %>
+      </div>
+
+      <div class="third">
+        <%= f.input :airbnb ,label: ('Synchroniser son calendrier avec Airbnb <i class="far fa-question-circle"></i>').html_safe %>
+        <%= f.input :booking ,label: ('Synchroniser son calendrier avec Booking <i class="far fa-question-circle"></i>').html_safe %>
+      </div>
+
+      <div class="third">
+        <label for="">Question fréquente</label>
+        <%= f.simple_fields_for :frequent_asks do |ask| %>
+          <%= ask.input :question %>
+          <%= ask.input :answer, as: :text, label: "Réponse" %>
+        <% end %>
+      </div>
+      <div class="second contact long">
+        <%= f.input :consent_cgv, as: :boolean, label: "J'accepte et certifie avoir pris connaissance des conditions générales d'utilisation",:input_html => { :checked => "" }, required:true %>
+      </div>
+      <%= link_to "voir les conditions générales d'utilisation", cgv_path, target: "_blank" %>
+
+      <%= f.button :submit, value: "Confirmer", class: "btn-green large", data: {action: "form#submitForm"} %>
+    <% end %>
+  </section>
+</main>
+<%= link_to "FAQ", faq_path() %>
+<script type="text/javascript">
+
+let buttons = document.querySelectorAll(".checkbox > label");
+  buttons.forEach((element) => {
+    if (element.firstElementChild.checked) {
+      element.parentElement.classList.add("active");
+    }
+    element.addEventListener("change", (event) => {
+      if ( event.target.checked ) {
+        event.currentTarget.parentElement.classList.add("active");
+      }
+      else {
+        event.currentTarget.parentElement.classList.remove("active");
+      }
+    });
+  });
+
+</script>

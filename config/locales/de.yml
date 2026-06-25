@@ -1,0 +1,39 @@
+de:
+  links:
+    home: "Home"
+    se_loger: "Ferien Wohnung"
+    alentours: "alld"
+    contact: "Contact"
+    summary: "Zusammenfassung"
+    location: "Standort"
+    tips: "Tipps"
+
+  hello: "Hello world"
+  nav:
+    accueil: "Guten Tag"
+    se_loger: "alld"
+    alentours: "In the surroundings"
+    contact: "Contact"
+  alentours:
+    title: "in the surroundings"
+    commerces:
+      boulangerie: "bäckerei und brotdepot"
+      supermarches: "kleine und große supermärkte"
+
+  date:
+    abbr_day_names:
+    - son
+    - mon
+    - die
+    - mit
+    - don
+    - fre
+    - sam
+    day_names:
+    - sonntag
+    - montag
+    - dienstag
+    - mittwoch
+    - donnerstag
+    - freitag
+    - samstag

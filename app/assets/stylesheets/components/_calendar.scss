@@ -1,0 +1,101 @@
+@import "config/colors";
+.simple-calendar {
+  margin: auto;
+  .calendar-heading {
+    text-align: center;
+  }
+  .calendar-title {
+    font-weight: bold;
+  }
+  td {
+    text-align: center;
+    //height: 37px;
+    //width: 37px;
+    border: none;
+    height: 50px;
+    font-weight: bolder;
+    //padding: 8px;
+  }
+  .cell-blocked {
+    //background-color: #6B6766;
+    text-decoration: line-through;
+    opacity: 0.5;
+    color: grey;
+    &:hover { pointer-events: none; }
+  }
+  .today { border: solid 2px $red; }
+  .date {
+
+  }
+  th {
+    //background-color: #333333;
+    background-color: transparent;
+    color: grey;
+    font-weight: 400;
+    font-size: 1em;
+    //padding: 5px 0px;
+    border: none;
+  }
+  tbody > tr > td {
+    //min-width: 50px;
+    //min-height: 50px;
+    //max-width: 50px;
+    //max-height: 50px;
+    .date {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: solid 1px transparent;
+      border-radius: 50%;
+      width: 2.2em;
+      height: 2.2em;
+      margin: auto;
+    }
+    &:hover {
+      cursor: pointer;
+      .date {
+        border: solid 1px whitesmoke;
+        background-color: whitesmoke;
+      }
+    }
+    .date.date-selected {
+      background-color: #333333;
+      color: white;
+      border: solid 1px #333333;
+    }
+  }
+}
+.calendar td { height: 100px; width: 14.28%; }
+#calendar-links {
+  display: flex;
+  justify-content: space-between;
+  border: solid 1px whitesmoke;
+  padding: 5px 20px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.12), 0 1px 1px rgba(0,0,0,0.24);
+  transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+  a {
+    text-decoration: none;
+    border: solid 1px transparent;
+    border-radius: 50%;
+    width: 2em;
+    height: 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    &:hover {
+      border: solid 1px whitesmoke;
+      border-radius: 50%;
+      background-color: whitesmoke;
+    }
+    &:visited, &:active, &:link {
+      color: black;
+    }
+  }
+  h2 { margin: 0px; }
+}
+.calendar-heading {
+  a { display: none; }
+}
+#dispos { text-align: center; }
