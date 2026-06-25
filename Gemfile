@@ -63,7 +63,7 @@ gem "friendly_id", "~> 5.5"
 gem "cloudinary", "~> 2.0"
 
 # Money handling
-gem "money-rails", "~> 1.15"
+gem "money-rails", "~> 3.0"
 
 # Active Storage validations
 gem "active_storage_validations"
